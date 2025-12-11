@@ -1,0 +1,20 @@
+#task2 {
+    padding: 20px; /* Внутрішні відступи з усіх боків — 20 пікселів */
+    background: #e8f4ff;
+    border: 3px solid #9fc2d8; /* Рамка товщиною 3 пікселі, суцільна (solid) */
+}
+
+.circle {
+    width: 80px;
+    height: 80px;
+    background: #7eff00;
+    border-radius: 50%;
+    display: inline-block; /* елемент розміщується в рядок з іншими елементами */
+    margin-left: 20px; /*елемент розміщується в рядок з іншими елементами */
+    
+}
+#btn2 {
+    width: 150px;   /* ширина */
+    height: 50px;   /* высота */
+    
+}
